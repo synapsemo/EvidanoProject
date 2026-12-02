@@ -1,4 +1,4 @@
-# [Evidano - Building an AI-Powered Qualitative Research Platform](https://www.evidano.com)
+# [Evidano - Building an AI-Powered Qualitative,Quantitative & Mixed method Analysis Platform](https://www.evidano.com)
 
  - **Role:** Ai Backend / Platform Engineer
  - **Duration:** ~4 years
