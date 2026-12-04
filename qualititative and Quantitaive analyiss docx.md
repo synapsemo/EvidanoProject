@@ -1,4 +1,7 @@
-# Research Analysis Basics
+# QDA Software
+Qualitative Data Analysis (QDA) software—also called CAQDAS (computer-assisted qualitative data analysis software)—is a digital workspace that helps researchers organize, code, search, and analyze non-numerical data like interview transcripts, surveys, articles, audio, video, and images
+
+## Research Analysis Basics
 
 Qualitative, quantitative and mixed methods: the key terms, what they mean, and what analysis software does with them. One running example is used throughout: why people drop out of a training programme.
 
